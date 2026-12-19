@@ -309,6 +309,7 @@
 - [Keka](https://www.keka.io/) - Compress to and extract from many archive file formats. ![Freeware][Freeware Icon]
 - [Knock](http://www.knocktounlock.com) - Unlock your Mac quickly and securely. ![Freeware][Freeware Icon]
 - [LaunchControl](http://www.soma-zone.com/LaunchControl/) - Create, manage and debug launchd services. ![Freeware][Freeware Icon]
+- [Lidnight](https://lidnight.app) - Native macOS menu bar utility that keeps a MacBook awake with the lid closed, with thermal and battery safety guards. 7-day trial, one-time purchase.
 - [Loading](http://bonzaiapps.com) - See when apps are using your network in your Mac menubar. [![Open-Source Software][OSS Icon]](https://github.com/BonzaiThePenguin/Loading/) ![Freeware][Freeware Icon]
 - [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html) - Protect your privacy.
 - [LumePane](https://lumepane.com/) - Native macOS console for display control, mouse-wheel smoothing, window layouts and a draggable dock. 14-day trial, one-time purchase.
