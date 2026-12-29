@@ -397,6 +397,7 @@
 - [Mocker](https://github.com/us/mocker) - Docker-compatible container CLI for macOS, built on Apple's Containerization framework. [![Open-Source Software][OSS Icon]](https://github.com/us/mocker) ![Freeware][Freeware Icon]
 - [mas](https://github.com/mas-cli/mas) - A CLI for the Mac App Store. [![Open-Source Software][OSS Icon]](https://github.com/mas-cli/mas) ![Freeware][Freeware Icon]
 - [quokka](https://github.com/dutradotdev/quokka) - Inspect and clean a USB-connected iPhone from the terminal. No jailbreak required. [![Open-Source Software][OSS Icon]](https://github.com/dutradotdev/quokka) ![Freeware][Freeware Icon]
+- [ward](https://github.com/whereisdw/ward) - Read-only local audit CLI for Claude Code and Codex session logs on macOS — summarizes files touched, shell commands, outbound network hosts, and redacted secret leaks. [![Open-Source Software][OSS Icon]](https://github.com/whereisdw/ward) ![Freeware][Freeware Icon]
 
 ## macOS Utilities
 
